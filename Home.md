@@ -12,5 +12,5 @@ Pedro Torres Cutillas <<pedro.torres@ieo.es>>
 
 # Actividades recientes
 
-- Funciones de probabilidad. [Notas]()
-- Modelos de dinámica de la población. [Notas]()
+- Funciones de probabilidad. [Notas](Probability.pdf)
+- Modelos de dinámica de la población. [Notas](PopulationDynamics.pdf)
