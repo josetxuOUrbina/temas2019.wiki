@@ -6,4 +6,4 @@ El objetivo principal de esta wiki es hacer accesibles algunos temas para los mi
 
 Sámar Saber <<samar.saber@ieo.es>>,
 Jose Luis Pérez Gil <<joseluis.perez@ieo.es>>,
-Pedro Torres Cutillas <<@ieo.es>>
+Pedro Torres Cutillas <<pedro.torres@ieo.es>>
