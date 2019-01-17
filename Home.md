@@ -20,7 +20,7 @@ Pedro Torres Cutilla <<pedro.torres@ieo.es>>
 # Primer examen
 
 - Test de respuestas múltiples temario específico [(Examen 1)](Galderak_2019_1.pdf)
-- Respuestas al test de respuestas múltiples temario específico [(Respuestas Examen 1)](Erantzunak_2019_1.pdf)  
+- Respuestas al test de respuestas múltiples temario específico [(Respuestas Examen 1); Egon lasai!]  
 
 # Prueba de aptitud para los titulares (y suplentes) del tribunal evaluador
 
