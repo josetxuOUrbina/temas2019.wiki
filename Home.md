@@ -20,7 +20,7 @@ Pedro Torres Cutilla <<pedro.torres@ieo.es>>
 # Primer examen
 
 - Test de respuestas múltiples temario específico [(Examen 1)](Galderak_2019_1.pdf)
-- Respuestas al test de respuestas múltiples temario específico [Respuestas Examen 1](Erantzunak_2019_1.pdf)  
+- Respuestas al test de respuestas múltiples temario específico [(Respuestas Examen 1)](Erantzunak_2019_1.pdf)  
 
 # Prueba de aptitud para los titulares (y suplentes) del tribunal evaluador
 
@@ -36,7 +36,7 @@ de la realización del mismo al azar.**
 - El proceso de selección de miembros del tribunal seguirá hasta obtener un número suficiente de miembros declarados como aptos;
   de manera que se garantice el desarrollo ajustado a ley del proceso de oposición.
 
-Solución a la prueba de aptitud para miembros del tribunal evaluador [Prueba aptitud](PruebaAptitud_2019.pdf)
+Solución a la prueba de aptitud para miembros del tribunal evaluador [(Prueba aptitud)](PruebaAptitud_2019.pdf)
 
  
 
