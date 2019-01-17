@@ -40,9 +40,13 @@ Solución a la prueba de aptitud para miembros del tribunal evaluador [(Prueba a
 
 # Resultados preliminares prueba de aptitud
 
+Ejemplo de análisis exploratorio de datos mediante un gráfico estadístico...
+
+
 ![](joyAptitud.png)
 
-Código para reproducir los resultados preliminares de la prueba de aptitud [(Código)](code_joyAptitude.R)
+**Código en R para reproducir los resultados preliminares de la prueba de aptitud** [(Código)](code_joyAptitude.R)
+
 
  
 
