@@ -8,12 +8,35 @@ El objetivo principal de esta wiki es hacer accesibles algunos temas para los mi
 
 Sámar Saber <<samar.saber@ieo.es>>,
 Jose Luis Pérez Gil <<joseluis.perez@ieo.es>>,
-Pedro Torres Cutillas <<pedro.torres@ieo.es>>
+Pedro Torres Cutilla <<pedro.torres@ieo.es>>
 
-# Actividades recientes
+# Temas e información relevante
 
 - Funciones de probabilidad. [Notas tema Funciones de probabilidad](Probability.pdf)
 - Modelos de dinámica de la población. [Notas tema Modelos dinámica de la población](PopulationDynamics.pdf)
 - Tema 56. [T-56. MSE](T_MSE_20190114.pdf)
 - Tema 45. [T-45. Gráficos estadísticos](T_45_Graphs.pdf)
+
+# Primer examen
+
+- Test de respuestas múltiples temario específico [Examen 1](Examen1.pdf)
+- Respuestas al test de respuestas múltiples temario específico [Examen 1](RespuestasExamen1.pdf)  
+
+# Prueba de aptitud para los titulares (y suplentes) del tribunal evaluador
+
+La prueba de aptitud consistirá en **estimar de manera razonada el valor de penalización que se ha de aplicar a
+cada pregunta en el primer ejercicio de la oposición (test de respuestas múltiples) para contrarrestar el efecto
+de la realización del mismo al azar.**
+
+- Cada miembro del tribunal evaluador dispondrá de una hora para la realización de la prueba de aptitud.
+- Los miembros del tribunal evaluador declarados como aptos seguirán en el proceso de oposición como miembros
+  de pleno derecho de dicho tribunal evaluador.
+- En el caso de que el número de miembros declarados aptos no sea suficiente para garantizar el proceso de oposición,
+  se buscarán nuevos candidatos que, a su vez, tendrán que superar la prueba de aptitud anteriormente mencionada.
+- El proceso de selección de miembros del tribunal seguirá hasta obtener un número suficiente de miembros declarados como aptos;
+  de manera que se garantice el desarrollo ajustado a ley del proceso de oposición.
+ 
+
+
+  
 
