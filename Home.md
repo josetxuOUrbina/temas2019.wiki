@@ -42,6 +42,8 @@ Solución a la prueba de aptitud para miembros del tribunal evaluador [(Prueba a
 
 ![](joyAptitud.png)
 
+Código para reproducir los resultados preliminares de la prueba de aptitud [(Código)](code_joyAptitude.R)
+
  
 
 
