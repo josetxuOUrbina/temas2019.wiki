@@ -38,6 +38,10 @@ de la realización del mismo al azar.**
 
 Solución a la prueba de aptitud para miembros del tribunal evaluador [(Prueba aptitud)](PruebaAptitud_2019.pdf)
 
+# Resultados preliminares prueba de aptitud
+
+![](joyAptitud.png)
+
  
 
 
