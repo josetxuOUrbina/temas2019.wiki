@@ -50,7 +50,8 @@ Ejemplo de análisis exploratorio de datos mediante un gráfico estadístico...
 
 # Cálculo de probabilidad de aprobar el examen (temario específico) en función del número de temas estudiados
 
-Ejemplo de aplicación de la función de **probabilidad hipergeométrica** [(Probabilidad aprobar)](ProbabilidadTemas.pdf) 
+Ejemplo de aplicación de la función de **probabilidad hipergeométrica**. El documento incluye explicación, tabla
+de probabilidades y código **R** para reproducir el análisis. [(Probabilidad aprobar)](ProbabilidadTemas.pdf) 
 
 
 ![](prAprobar.png)
