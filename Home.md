@@ -57,7 +57,7 @@ de probabilidades y código **R** para reproducir el análisis. [(Probabilidad a
 ![](prAprobar.png)
 
 | estudiados | no estudiados | sorteados | P(aprobar) % |
-| --- | --- | --- | --- |
+| ---: | ---: | :---: | ---: |
 | `0`  | 60 | 2 | 0.00   | 
 | `5`  | 55 | 2 | 16.10  | 
 | `10` | 50 | 2 | 30.79  | 
