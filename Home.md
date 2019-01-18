@@ -45,9 +45,15 @@ Ejemplo de análisis exploratorio de datos mediante un gráfico estadístico...
 
 ![](joyAptitud.png)
 
+
 **Código en R para reproducir los resultados preliminares de la prueba de aptitud** [(Código)](code_joyAptitude.R)
 
+# Cálculo de probabilidad de aprobar el examen (temario específico) en función del número de temas estudiados
 
+Ejemplo de aplicación de la función de **probabilidad hipergeométrica** [(Probabilidad aprobar)](ProbabilidadTemas.pdf) 
+
+
+![](prAprobar.png)
  
 
 
