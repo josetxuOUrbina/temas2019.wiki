@@ -16,6 +16,7 @@ Pedro Torres Cutilla <<pedro.torres@ieo.es>>
 - Modelos de dinámica de la población. [(Notas tema Modelos dinámica de la población)](PopulationDynamics.pdf)
 - Tema 56. [(T-56. MSE)](T_MSE_20190114.pdf)
 - Tema 45. [(T-45. Gráficos estadísticos)](T_45_Graphs.pdf)
+- Tema 18. [Bayes](T18_Bayes_20170127.pdf)
 
 # Primer examen
 
