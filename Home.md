@@ -41,7 +41,7 @@ Solución a la prueba de aptitud para miembros del tribunal evaluador [(Prueba a
 
 # Resultados preliminares prueba de aptitud
 
-Ejemplo de análisis exploratorio de datos mediante un gráfico estadístico...
+Ejemplo de cálculo de intervalos de confianza del 95% para una variable normal estándar...
 
 
 ![](joyAptitud.png)
