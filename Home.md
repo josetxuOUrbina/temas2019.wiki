@@ -18,6 +18,7 @@ Pedro Torres Cutilla <<pedro.torres@ieo.es>>
 - Tema 45. [(T-45. Gráficos estadísticos)](T_45_Graphs.pdf)
 - Tema 18. [(Bayes)](T18_Bayes_20170127.pdf)
 - Modelo de crecimiento exponencial negativo. [(Notas evolución cohorte)](ExponentialDecay.pdf)
+- Modelos de producción. [(Notas Modelos de Producción)](ProductionModels_2019.pdf)
 
 # Primer examen
 
